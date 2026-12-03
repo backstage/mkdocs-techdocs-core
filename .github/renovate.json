@@ -3,10 +3,14 @@
 
   "extends": [
     "config:recommended",
-    ":disableDependencyDashboard",
     ":label(dependencies)",
     ":gitSignOff"
   ],
+
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": ["dependencies", "security"]
+  },
 
   "packageRules": [
     { "matchCategories": ["python"], "rangeStrategy": "widen" },

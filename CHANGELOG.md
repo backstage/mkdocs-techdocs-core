@@ -2,6 +2,60 @@
 
 <!-- version list -->
 
+## v2.0.0 (2026-12-03)
+
+### Bug Fixes
+
+- **deps**: Cap mkdocs below 2.0
+  ([`e9fd7da`](https://github.com/backstage/mkdocs-techdocs-core/commit/e9fd7daaab675ffe2c73ac64abdb67904b07ea2f))
+
+### Chores
+
+- **deps**: Update dependency markdown to >=3.2,<3.12
+  ([`55d063b`](https://github.com/backstage/mkdocs-techdocs-core/commit/55d063b70c19fb539fc22cc5192e297919b26674))
+
+- **deps**: Update dependency mkdocs-github-admonitions-plugin to v0.1.2
+  ([`b987c2c`](https://github.com/backstage/mkdocs-techdocs-core/commit/b987c2c76c4b15494b621cd7ca118a49c7514a3b))
+
+- **deps**: Update dependency mkdocs-material to v9.8.2
+  ([`5de050a`](https://github.com/backstage/mkdocs-techdocs-core/commit/5de050a129e15a04849df9a0c24b2b3f2bdaa201))
+
+- **deps**: Update dependency plantuml-markdown to v3.11.3
+  ([`e3eb771`](https://github.com/backstage/mkdocs-techdocs-core/commit/e3eb771b463610deb1031c7deae0f6e699b25b00))
+
+- **deps**: Update dependency plantuml-markdown to v3.11.6
+  ([`720922a`](https://github.com/backstage/mkdocs-techdocs-core/commit/720922aff00553c1bcd14ef76a67291fb0b60f77))
+
+- **deps**: Update dependency pymdown-extensions to v11.0.2
+  ([`6b0908e`](https://github.com/backstage/mkdocs-techdocs-core/commit/6b0908e55de5764679b5b6dbf6af669c72028e92))
+
+- **deps**: Update dependency pymdown-extensions to v12
+  ([`bf33219`](https://github.com/backstage/mkdocs-techdocs-core/commit/bf33219e978b7a993a156ddf80ac59c7c6575491))
+
+- **deps**: Update dependency pymdown-extensions to v13
+  ([`37b3809`](https://github.com/backstage/mkdocs-techdocs-core/commit/37b380952badfe7b204d98e0aaebe960e86453ff))
+
+- **deps**: Update dependency python to 3.15
+  ([`f0e3929`](https://github.com/backstage/mkdocs-techdocs-core/commit/f0e392922cfa1186f27ebae282c464cfb6c23aba))
+
+- **deps**: Update pypa/gh-action-pypi-publish action to v1.14.3
+  ([`d89e4b6`](https://github.com/backstage/mkdocs-techdocs-core/commit/d89e4b6a300f064d9ee98807e6904b0c2a767900))
+
+### Documentation
+
+- Update minimum Python version in README
+  ([`0ac6357`](https://github.com/backstage/mkdocs-techdocs-core/commit/0ac6357ed0020600f03244e7eca6b02afea38562))
+
+### Features
+
+- Drop support for Python 3.10, add 3.15
+  ([`27eef0c`](https://github.com/backstage/mkdocs-techdocs-core/commit/27eef0c3cbde76094cb75ccd60d217a351e7b553))
+
+### Breaking Changes
+
+- Python 3.10 is no longer supported; requires Python >=3.11.
+
+
 ## v1.7.1 (2026-08-21)
 
 ### Bug Fixes
